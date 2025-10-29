@@ -13,9 +13,11 @@ export const Footer = () => {
                     </p>
 
                     <div className="flex gap-4 mt-4 text-purple-400 text-lg">
-                        <a className="hover:text-white transition" href="https://intagram.com" target="_blank" rel="noopener noreferrer">
-                           Instagram
-                        </a>
+                        <a className="hover:text-white transition" href="https://instagram.com"><AiFillInstagram size={30} /></a>
+                        <a className="hover:text-white transition" href="https://facebook.com"><AiFillFacebook size={30} /></a>
+                        <a className="hover:text-white transition" href="https://github.com"><AiFillGithub size={30} /></a>
+                        <a className="hover:text-white transition" href="https://x.com"><AiOutlineX size={30} /></a>
+
                     </div>
                 </div>
 
